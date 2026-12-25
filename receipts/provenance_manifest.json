@@ -692,8 +692,8 @@
     },
     {
       "path": "verify_receipts.py",
-      "sha256": "19b19c7e7535d401b3de8e8afa8af02b604fe134af757df7341bdb63fdec976c",
-      "bytes": 9380
+      "sha256": "4a2ed5219c9d1e01d5dad203a6659dfa607c699c94fdd348186026ce3d97747c",
+      "bytes": 9379
     }
   ],
   "public_scope": "PROOFS_AND_RECEIPTS_ONLY_NO_SOLVER_CODE"

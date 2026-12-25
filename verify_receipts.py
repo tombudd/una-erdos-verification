@@ -8,7 +8,10 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 from pathlib import Path
+
+sys.dont_write_bytecode = True
 
 
 def sha256_file(path: Path) -> str:
