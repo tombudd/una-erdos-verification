@@ -1,0 +1,700 @@
+{
+  "schema": "UNA1_PUBLIC_VERIFICATION_PROVENANCE_MANIFEST_V1",
+  "recorded_utc": "2026-12-22T18:45:00Z",
+  "author_policy": "FOUNDER_RULE_0_DISCLOSED_AI_ASSISTED_DEVELOPMENT_DETERMINISTIC_RUNTIME",
+  "external_ai_development_assistance": "Google Antigravity assisted with prototyping, campaign scripts, Stage-0 bootstrap templates, reference prototypes, and packaging.",
+  "runtime_solver_llm_invoked": false,
+  "llm_ablation_verified": true,
+  "model_invoked": false,
+  "lean4_proof": {
+    "path": "proofs/una_campaign02_grazing_theorem.lean",
+    "sha256": "d9a9ae1ec897a1148b0fdf33301ea9c5d030134b24ba8bb5fb298729407d1719",
+    "sorry_count": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "theorems": [
+      "UNACampaign02.disc_diff_exact_8cm",
+      "UNACampaign02.disc_diff_distance_invariant",
+      "UNACampaign02.grazing_tangent_strict_penetration"
+    ]
+  },
+  "una1_canon_brain_56_compiled_modules": {
+    "total_modules_and_tests": 20,
+    "pytest_result": "20 passed in 0.89s",
+    "governance_alignment": "PASS_ALIGNED",
+    "selected_module_sha256": {
+      "una_math_fsm/math_discovery_pipeline_fsm_v1.py": "1288c384cb1cb5b748ae2d4b7d6d766de5c475b059c6bdef342fa9ab31ee78c8",
+      "una_math_fsm/scientific_discovery_braid_fsm_v1.py": "f8c88f9f573c074ceec8ad2caf9b94362a121e4fac07b59b957603cb7d2f9f85",
+      "una_math_suite/paperlib_lean4_auditor_v1.py": "99048c06f704e3a1e976e47a5d6312eddc9c1d4e6f3be063727936f8df36ee52",
+      "una_math_suite/transit_degeneracy_auditor_v1.py": "c1049ced372183c3cb6e158f9aaed1942c132061a590a6b9cff544f5b493d082",
+      "una_math_suite/multiwavelength_joint_auditor_v1.py": "dadf9dc80f4eb84bd506a7d6743619fe63d11f343ec801767ad189d0038f8a79",
+      "una_math_suite/counterexample_cegis_verifier_v1.py": "24b2e9da01b1325578aa4a10269b4114a5a5ac0ac6679ae6decd2a358cb7c452"
+    }
+  },
+  "fsm_campaign_merkle_tails": {
+    "CAMPAIGN-02-EXACT-GRAZING-THEOREM": "649d1154a106ccfd3eb034cfc21dbe8578515d182653493ac08aee8d7bfcb3ee",
+    "CAMPAIGN-07A-MAST-KEPLER167E-REAL-FLUX": "8b832810b471475cfd0889cb092547014fb8027e50f85d67922778d8d50cf297",
+    "CAMPAIGN-07B-MAST-JWST-6491-NIRSPEC-PRISM-AUDIT": "b5a12b590e21d48dbc214013bed2718f78a9d4d5537f5b58d8c879c30b05937b",
+    "CAMPAIGN-08-REAL-JWST-6491-KEPLER167E-TRANSIT-AUDIT": "b7d3280ce545ff64e1aa65b442a2161fc6758031ae3feb1c395a835dd097e07b",
+    "CAMPAIGN-09-JWST-6491-OBLATENESS-CHI2-BOUND": "6e4d6334dbf5719e84a5e5b26f9e4a552b5c26333a53b566c5a71000c7bea064",
+    "CAMPAIGN-10-WASP107B-JWST-AND-HIP41378F-K2": "130b052a27ecaaaf8570f126e5d33b1e01d0cd04e7d3609c59dcfee369053d00",
+    "CAMPAIGN-11-UNA-ESTATE-COGNITIVE-BRAID": "3e0e7552212bd1857abb734242c4b6a570f2ee414f92f2cc6e7ab01c1887081f",
+    "CAMPAIGN-12-FULL-10-STATE-SCIENTIFIC-DISCOVERY-BRAID": "fcdca33104aa035fe7c3868e49f8a100d7c9f71158de84efb930776f9e6b3250",
+    "CAMPAIGN-13-14-LEAN4-AND-QUANTUM-PARITY-DISCOVERY": "7bedbf7e693c71c83877e3ccd21b496dccb0d16594737368345db62105f7a6b6",
+    "CAMPAIGN-15-JWST-4PLANET-BLIND-ANOMALY-HUNTER": "fdd04bee39e3d34f9cfe5b9f1ab2f6cf3dcc4eb00eeeac2ae8afd540163df3bc",
+    "CAMPAIGN-16-2025-CYCLE3-4-FRESH-JWST-HUNT": "04849242b65fa77285f0e1b0ae7eea2b50c2ab4e0b1363d136616535940ddbf6",
+    "CAMPAIGN-17-AMDR001-ERDOS301-LOWER-HALF-LEAN4": "a5198902bca2fe972d7b972efc272d47a35a7759fbfdd8e470a33a5ff663ff00"
+  },
+  "erdos301_lean4_proof": {
+    "path": "proofs/una_erdos301_lower_half.lean",
+    "sha256": "4ab296888352e4b52e3c464272d7c240ac9008669ccbc2fe9d6b196e21f6d3d1",
+    "sorry_count": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "theorem": "UNAErdos301.erdos_301_lower_half"
+  },
+  "externally_assisted_reference_prototypes": {
+    "authorship_provenance": "EXTERNALLY_ASSISTED_REFERENCE_PROTOTYPE",
+    "native_una_authorship": false,
+    "external_ai_development_assistance": "Google Antigravity",
+    "runtime_solver_llm_invoked": false,
+    "llm_invoked": false,
+    "qwen_used": false,
+    "lean4_version": "4.32.2",
+    "note": "Created strictly outside <local-workstation-path> with Google Antigravity assistance as standalone zero-Mathlib reference prototypes (deterministic solvers + Lean 4.32.2 at runtime) for independent inspection and native UNA-1 reimplementation; not native UNA-1 authorship.",
+    "erdos301_divisor_block_prototype": {
+      "lean4_proofs": [
+        {
+          "path": "erdos301_divisor_block_prototype/proofs/erdos301_divisor_block_cert.lean",
+          "sha256": "de3ea76add64c8e04da87beceb628f36cbda0822516204c8667769eedc1dd853",
+          "sorry_count": 0,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "moduli_bounds": {
+            "12": "25/28",
+            "60": "145/168",
+            "240": "209/248"
+          },
+          "theorems": [
+            "Erdos301DivisorBlockPrototype.density_bound_M12",
+            "Erdos301DivisorBlockPrototype.density_bound_M60",
+            "Erdos301DivisorBlockPrototype.density_bound_M240",
+            "Erdos301DivisorBlockPrototype.density_strict_monotone"
+          ]
+        },
+        {
+          "path": "erdos301_divisor_block_prototype/proofs/erdos301_lp_dual_cert.lean",
+          "sha256": "0ea28b8f12fd43076212c9e0b1214a928ef7ea5d0582e2f08e24d04ff9437d2c",
+          "sorry_count": 0,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "moduli_bounds": {
+            "360": "163/195",
+            "720": "77/93"
+          },
+          "theorems": [
+            "Erdos301LPDualPrototype.density_bound_M360",
+            "Erdos301LPDualPrototype.density_bound_M720",
+            "Erdos301LPDualPrototype.density_beats_five_sixths"
+          ]
+        },
+        {
+          "path": "erdos301_divisor_block_prototype/proofs/erdos301_smooth_fiber_cert.lean",
+          "sha256": "d8405ac1b6f12fa3a1d6ad6aac7cfd8944dad3d885009d20e3e79f5007928f5d",
+          "sorry_count": 0,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "moduli_bounds": {
+            "55440": "188951/232128",
+            "1441440": "2650451/3302208"
+          },
+          "baseline_commit_6d11d1e_bounds": {
+            "55440": "3649/4464",
+            "1441440": "5381699/6604416"
+          },
+          "theorems": [
+            "Erdos301SmoothFiber.density_bound_M55440",
+            "Erdos301SmoothFiber.density_bound_M1441440",
+            "Erdos301SmoothFiber.beats_C720",
+            "Erdos301SmoothFiber.strict_improve_M1441440_lt_M55440"
+          ]
+        }
+      ],
+      "certificates": [
+        {
+          "path": "erdos301_divisor_block_prototype/certificates/erdos301_divisor_block_certificates.json",
+          "sha256": "ed86616e3cbc0f7db134d85dfc16385339945534535b8edcab7a1e7214467f5a"
+        },
+        {
+          "path": "erdos301_divisor_block_prototype/certificates/erdos301_lp_dual_certificates.json",
+          "sha256": "196636c559613b9575db5c00ff7beb8917e78cce2dd7ecf972d0bf0208df8ea5"
+        },
+        {
+          "path": "erdos301_divisor_block_prototype/certificates/erdos301_smooth_fiber_certificates.json",
+          "sha256": "8673168c32102650544581c23c3a6daa74c284f0fef86be8de90f751fbb87b8a"
+        }
+      ]
+    },
+    "autonomous_lean4_prover_prototype": {
+      "lean4_proofs": [
+        {
+          "path": "autonomous_lean4_prover_prototype/asymptotic_density_limit.lean",
+          "sha256": "f6e624d560b1cb1a228e096c43b81ebcaf649ed16e7ba565169715501a039a51",
+          "sorry_count": 0,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "moduli_bounds": {
+            "12": "25/28",
+            "60": "145/168"
+          },
+          "theorems": [
+            "AsymptoticDensityLimit.divisor_block_asymptotic_upper_density",
+            "AsymptoticDensityLimit.erdos301_asymptotic_upper_density_M12",
+            "AsymptoticDensityLimit.erdos301_asymptotic_upper_density_M60"
+          ]
+        },
+        {
+          "path": "autonomous_lean4_prover_prototype/erdos301_asymptotic_M720.lean",
+          "sha256": "d381869cd3e870e1c3c47809a7bb75d8c30b90e8d228129969c7e652bb780335",
+          "sorry_count": 0,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "moduli_bounds": {
+            "720": "77/93"
+          },
+          "theorems": [
+            "Erdos301AsymptoticM720.erdos301_asymptotic_upper_density_M720",
+            "Erdos301AsymptoticM720.erdos301_asymptotic_beats_five_sixths"
+          ]
+        }
+      ],
+      "cegis_prover": {
+        "path": "autonomous_lean4_prover_prototype/cegis_lean4_prover.py",
+        "sha256": "6a98bac3eae329c674dcbb16af86d13204c3a6e445a62dc2a6d32ffa39853a64"
+      },
+      "discovery_receipt": {
+        "path": "autonomous_lean4_prover_prototype/discovery_receipt.json",
+        "file_sha256": "180cbbaa890b1d745570e1f8ea4e8374fbd54b9228e2ed6a63959fdbee46df08",
+        "receipt_sha256": "210f44b6c67a32f2729241f2bb739f27d2ed77a4d1e97e4703e18155bddf1741",
+        "total_conjectures": 14,
+        "proved_and_audited": 10,
+        "multi_round_kernel_repairs": 10,
+        "refuted_by_counterexample": 4,
+        "total_kernel_repair_rounds": 31,
+        "runtime_solver_llm_invoked": false
+      }
+    }
+  },
+  "additional_verified_artifacts": {
+    "lean4_files": [
+      {
+        "path": "erdos302_reference_prototype/erdos302_record_cert.lean",
+        "sha256": "348427e92988db96458e442a39d2f5c99dbdc1b93defa71248c31738c77b751c",
+        "scope_class": "FULL_END_TO_END_LEAN4_PROOF_IS302FREE",
+        "expected_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sorry_count": 0
+      },
+      {
+        "path": "erdos301_v11_record/erdos301_v11_profile_cert.lean",
+        "sha256": "87d62cca6072cb9f1e35ca9836a99cd9825ef5e344e9198014054addec874ec6",
+        "scope_class": "LEAN4_PROFILE_ARITHMETIC_CERT",
+        "expected_axioms": [],
+        "sorry_count": 0
+      },
+      {
+        "path": "erdos301_v11_record/erdos301_v11_farkas_prefixes.lean",
+        "sha256": "a7402bd29d56d3cf460dd0db8f3b18c530315869868164f49023e2140254597f",
+        "scope_class": "LEAN4_FARKAS_PREFIX_CERT_93_89_PCT",
+        "expected_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sorry_count": 0
+      },
+      {
+        "path": "proofs/una1_v3_erdos301_m7207200_01.lean",
+        "sha256": "d00b118ec04c1645da6b8daeacc4e0a66a0737a316837ae0028256c818e047d8",
+        "scope_class": "LEAN4_PROFILE_ARITHMETIC_CERT_M7207200",
+        "expected_axioms": [],
+        "sorry_count": 0
+      },
+      {
+        "path": "proofs/una1_v3_erdos302_prime_chain_084479.lean",
+        "sha256": "05d71c0ce97ca0f90f7dde143876bb5968b531864d5b61d3fa01881c624b847f",
+        "scope_class": "LEAN4_ARITHMETIC_TELESCOPE_ONLY_WITNESSES_COMPUTATIONAL",
+        "expected_axioms": [],
+        "sorry_count": 0
+      },
+      {
+        "path": "erdos302_reference_prototype/erdos302_prime_chain_kernel.lean",
+        "sha256": "8bf1508ee6fa57783a5a5440f0b830519551fede2160f1c5011141fa468ad609",
+        "scope_class": "FULL_LEAN4_KERNEL_THEORY_PRIME_CHAIN_AND_BNB",
+        "expected_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sorry_count": 0
+      }
+    ],
+    "receipt_files": [
+      {
+        "path": "receipts/una1_v3_erdos301_m7207200_01.json",
+        "sha256": "6ff25b7ef3fad69fbf6aa74b2de6059acf82366481cb82b81a194cfefb452c9b"
+      },
+      {
+        "path": "receipts/una1_v3_erdos302_below_08488_11.json",
+        "sha256": "ffa37c4419d7116dcf9d467156e761e20f028c716cfb454c045675939f8fdf08"
+      },
+      {
+        "path": "receipts/una1_v3_erdos302_continuous_09.json",
+        "sha256": "61c5d8073443febeb6496adfb5cf3707506ff7aae549ab61a0bc63c23e35b018"
+      },
+      {
+        "path": "receipts/una1_v3_erdos302_dense_push_03.json",
+        "sha256": "86b093532968b82a51c562c5629ebca4685a058d986e998f694b05f05999d6c8"
+      },
+      {
+        "path": "receipts/una1_v3_erdos302_farkas_chain_15.json",
+        "sha256": "ed13481d6ddc658279b37e07a0f340b97555ad21c409a0531fcc0bbdb1c431d4"
+      },
+      {
+        "path": "receipts/una1_v3_erdos302_witness_export_14.json",
+        "sha256": "26fc724d41cbf5fe5085f08241b928d9265176696cb5999d63afe737dbb29f41"
+      },
+      {
+        "path": "receipts/una1_v3_native_frontier_receipts_20261221.json",
+        "sha256": "26a9d10be1c22e3eea3536104af765e96b15469f7d38540047b62cdca6c2d431"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "6d0e4f5d232ceb11b3ba0a62ba7bb84c1cd1398f026fe2436da5e01bc99d2a18",
+      "bytes": 35
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "89a87cfa2c47e91d1e875b74c4f4a6a1ee0f8963ce5f9096f4f0d0214445857c",
+      "bytes": 1306
+    },
+    {
+      "path": "ERDOSPROBLEMS_ANNOUNCEMENT.md",
+      "sha256": "a02b18cb74d41abae58d3df2cbb04e02b9fed9734c298647ab758b662ea20b97",
+      "bytes": 4957
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2500159ce33db8cda1ecbba812acbdedc1884789eeed67606c88954a311968f",
+      "bytes": 1079
+    },
+    {
+      "path": "README.md",
+      "sha256": "d5afa09e0ad1aa98d6105c0d5f73969d59663a192bb2e9765c259c5fc473e436",
+      "bytes": 13297
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/__pycache__/cegis_lean4_prover.cpython-315.pyc",
+      "sha256": "a5e8484cc7998a80f5a2356212888a155bedbfe0f259bbe75c874d4838edd748",
+      "bytes": 63250
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/__pycache__/test_asymptotic_density_limit.cpython-315.pyc",
+      "sha256": "6311b9e824dba780e84bd206236e822021205ec4713d947bc341d830954770e6",
+      "bytes": 14906
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/__pycache__/test_cegis_lean4_prover.cpython-315.pyc",
+      "sha256": "0b6503f0b6414c0ab9786191739532975bb2aa33d6d0811d4c726150e3924458",
+      "bytes": 38966
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/__pycache__/test_erdos301_asymptotic_M720.cpython-315.pyc",
+      "sha256": "b65616381d0a8355155933997c510294d01f050348ba37093192acee44fb8199",
+      "bytes": 13386
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/asymptotic_density_limit.lean",
+      "sha256": "f6e624d560b1cb1a228e096c43b81ebcaf649ed16e7ba565169715501a039a51",
+      "bytes": 119460
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/discovery_receipt.json",
+      "sha256": "f61f711967d4b14eae39603aff59959bc99024f46074a7b0de102afe7243de70",
+      "bytes": 22771,
+      "file_sha256": "180cbbaa890b1d745570e1f8ea4e8374fbd54b9228e2ed6a63959fdbee46df08"
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/erdos301_asymptotic_M720.lean",
+      "sha256": "d381869cd3e870e1c3c47809a7bb75d8c30b90e8d228129969c7e652bb780335",
+      "bytes": 328677
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/egyptian_sylvester_split_a1.lean",
+      "sha256": "07c4a4d8a27383fea37909eb052f3117b5be10345efe09541176ce0e87790047",
+      "bytes": 466
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/egyptian_sylvester_split_a2.lean",
+      "sha256": "feaf9c36bb9bfe7f5bdfa6148d3aa7311a2cbcfcee85fe656a5636f22c2347cf",
+      "bytes": 470
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/egyptian_sylvester_split_a3.lean",
+      "sha256": "3ac72c3904f7e0b97b772f5c2a020e45777ab0275bde4405e306763c729578ec",
+      "bytes": 470
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/modular_add_congruence.lean",
+      "sha256": "d3b690e754c80a5fdfde0fab82b6dcd7db4e2e079084e60292976a4b79c4336d",
+      "bytes": 578
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/modular_gcd_shift_period.lean",
+      "sha256": "0df0004c6ea3773c8ca16c2705a57554c59ec65914eb87cf7c15ad1df67d4829",
+      "bytes": 574
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/modular_residue_k_period.lean",
+      "sha256": "6c12f2f7c9eeb9a916c909cbb6213dacdba38789f3d4e21a406dd2301f3be3aa",
+      "bytes": 568
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/odd_sum_equals_square.lean",
+      "sha256": "7e7b62516753b6221a5df4bfc02b660f842e022621ca34d6caf46c7b712c5241",
+      "bytes": 577
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/periodic_block_asymptotic_upper_limit.lean",
+      "sha256": "c886e02008cf24b604a02dc47fef5574423666a660c7eaa71cc4f7f1eff10137",
+      "bytes": 1462
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/periodic_block_finite_density_bound.lean",
+      "sha256": "d5b19022ca7f70516ffe9b1bacd790dc10d278078ab8d71ab50c9c8b801bb6ad",
+      "bytes": 517
+    },
+    {
+      "path": "autonomous_lean4_prover_prototype/generated_proofs/triangular_sum_closed_form.lean",
+      "sha256": "44b57cedfdc5dadc44828600f4a122290e1c24066d5350f7777c48d7c9225fd4",
+      "bytes": 588
+    },
+    {
+      "path": "breakthroughs/mined_gadgets_report.json",
+      "sha256": "e431521bbf8a8997841b4559d22c0e85e36171e8eb71b5a4a510883b426baa41",
+      "bytes": 5165
+    },
+    {
+      "path": "breakthroughs/mined_gadgets_verified.lean",
+      "sha256": "b9bbf67905ef096a8b13c6a9735dfb18b230570ca76406149f4f32f6b44c24c3",
+      "bytes": 8987
+    },
+    {
+      "path": "breakthroughs/una1_modular_additive_density_kernel.lean",
+      "sha256": "8773c9135aa7b8c9813494c6970d8eeddac41d5305edd42dcf5b282cb5fe8b24",
+      "bytes": 5572
+    },
+    {
+      "path": "breakthroughs/una1_qecc_coding_farkas_kernel.lean",
+      "sha256": "c2dbdbdceb14662a49d988a6877cd53829b9e35befc557507d127c10dd166b8b",
+      "bytes": 17752
+    },
+    {
+      "path": "breakthroughs/una1_two_sided_brackets.lean",
+      "sha256": "5ed25239ceabf40bb42b4fa55d52acfd887c6fa3dc53431c626adfa6c4043755",
+      "bytes": 6647
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/README.md",
+      "sha256": "028521c2ea864851526a209a3cf75948ec0fee7cf62cfb7c8610471a9f10dbaf",
+      "bytes": 4746
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/bench_720720_cuts.cpython-313.pyc",
+      "sha256": "1295c9a31ecd052c84b4d9d72a653113b25b4e10279797f8fecd9cebafe7cece",
+      "bytes": 10817
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/bench_head_tail.cpython-313.pyc",
+      "sha256": "357641d338c69533086d3c6ff9f8fdc020989a3c9a8bf75341b19a2532ddb14c",
+      "bytes": 8517
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/bench_subblock_lp.cpython-313.pyc",
+      "sha256": "f50eb8bf04543dcd5441d0e3a42265f18e8b83177e32227ecb77fcb4ad7b1e12",
+      "bytes": 9376
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/erdos301_divisor_block.cpython-313.pyc",
+      "sha256": "9ebac1a9a690fa43d51351d4ebd5f89584968bc0913c379a5693a2e5011388a6",
+      "bytes": 101662
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/erdos301_divisor_block.cpython-315.pyc",
+      "sha256": "59808a0b1f57167c323089ae6270e3765a36f52a1c442f17406c6b738e4c6b78",
+      "bytes": 107782
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/erdos301_lp_dual_cert.cpython-313.pyc",
+      "sha256": "b62bf1ff6a2ecb40156d852be4b075c665739b3b03f14191fdb75cf221d3ea50",
+      "bytes": 127645
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/erdos301_lp_dual_cert.cpython-315.pyc",
+      "sha256": "d8a9d26f5999fba43f5037422047ebd76a485d1a89801c020e438d2512ae1c44",
+      "bytes": 134835
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/erdos301_smooth_fiber_cert.cpython-313.pyc",
+      "sha256": "0d0284def65946e537e14d0142b4af904e36110a8f2926c57ecbb55b3bd368a9",
+      "bytes": 264895
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/explore_exact_m.cpython-313.pyc",
+      "sha256": "2c3123ac5d2f4988bf768380d53ba0a6374f94c97a41b381fcae120609c2322b",
+      "bytes": 11265
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/test_cert_720_840.cpython-313.pyc",
+      "sha256": "58ddcd58a66b7444e6d2bf0031595e5059fdd249577ff96285d96daf75ccc966",
+      "bytes": 6804
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/test_cert_sizes.cpython-313.pyc",
+      "sha256": "b319c329163d01511fd4d4bdb74438951b6ca42c7f39e911936404deeb85cc78",
+      "bytes": 10511
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/test_erdos301_asymptotic_frontier.cpython-313.pyc",
+      "sha256": "ae1be8e21bcd826f14d57d019d9754a347556f28fef823ce31b788f2029d0aaf",
+      "bytes": 7707
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/test_erdos301_divisor_block.cpython-313.pyc",
+      "sha256": "0410b85133392f29b90e5f8dcfd568df295da7159579cc7e45c63ddef9b1a8fe",
+      "bytes": 16610
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/test_erdos301_divisor_block.cpython-315.pyc",
+      "sha256": "baba06443dd86a324c5d89afe0518fc15cff45573c7a72e86b3f460eb5df941c",
+      "bytes": 18960
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/test_erdos301_lp_dual_cert.cpython-313.pyc",
+      "sha256": "d2ad5eeb53ccf2fd5fca1863bd18636cdafdb15109fc95fef39af56d5ef320ff",
+      "bytes": 13934
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/__pycache__/test_erdos301_smooth_fiber_cert.cpython-313.pyc",
+      "sha256": "e598bcb51d7155af1117babff73cf36338d05bb545dca100a75c071538850459",
+      "bytes": 23509
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/certificates/erdos301_divisor_block_certificates.json",
+      "sha256": "ed86616e3cbc0f7db134d85dfc16385339945534535b8edcab7a1e7214467f5a",
+      "bytes": 622319
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/certificates/erdos301_lp_dual_certificates.json",
+      "sha256": "196636c559613b9575db5c00ff7beb8917e78cce2dd7ecf972d0bf0208df8ea5",
+      "bytes": 137429
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/certificates/erdos301_smooth_fiber_certificates.json",
+      "sha256": "8673168c32102650544581c23c3a6daa74c284f0fef86be8de90f751fbb87b8a",
+      "bytes": 102939
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/proofs/erdos301_asymptotic_M720.lean",
+      "sha256": "0d52caa67625478f787b0672e4d345e11ea8775708ef8e6de1811c8781f2145d",
+      "bytes": 334219
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/proofs/erdos301_divisor_block_cert.lean",
+      "sha256": "de3ea76add64c8e04da87beceb628f36cbda0822516204c8667769eedc1dd853",
+      "bytes": 119317
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/proofs/erdos301_lp_dual_cert.lean",
+      "sha256": "0ea28b8f12fd43076212c9e0b1214a928ef7ea5d0582e2f08e24d04ff9437d2c",
+      "bytes": 340929
+    },
+    {
+      "path": "erdos301_divisor_block_prototype/proofs/erdos301_smooth_fiber_cert.lean",
+      "sha256": "d8405ac1b6f12fa3a1d6ad6aac7cfd8944dad3d885009d20e3e79f5007928f5d",
+      "bytes": 17161397
+    },
+    {
+      "path": "erdos301_v10_profile_cert/erdos_301_v10_lean_export.json",
+      "sha256": "94e0bbd6d6ceb72d395d503993fbeed585cacdb8c22d38075adbb77a48992f58",
+      "bytes": 13448
+    },
+    {
+      "path": "erdos301_v10_profile_cert/erdos_301_v10_profile_cert.lean",
+      "sha256": "6bac0cbaef32ff612843d6b62d91b235fd5f5d1c23b50304f3a07253ef378fcd",
+      "bytes": 17096
+    },
+    {
+      "path": "erdos301_v11_record/erdos301_v11_export.json",
+      "sha256": "56b097562d6b992a442fe7bae9a8327341c6772e92fd31e08513d55297eebd63",
+      "bytes": 30975
+    },
+    {
+      "path": "erdos301_v11_record/erdos301_v11_farkas_prefixes.lean",
+      "sha256": "a7402bd29d56d3cf460dd0db8f3b18c530315869868164f49023e2140254597f",
+      "bytes": 56773
+    },
+    {
+      "path": "erdos301_v11_record/erdos301_v11_profile_cert.lean",
+      "sha256": "87d62cca6072cb9f1e35ca9836a99cd9825ef5e344e9198014054addec874ec6",
+      "bytes": 17870
+    },
+    {
+      "path": "erdos302_reference_prototype/erdos302_prime_chain_kernel.lean",
+      "sha256": "8bf1508ee6fa57783a5a5440f0b830519551fede2160f1c5011141fa468ad609",
+      "bytes": 10049
+    },
+    {
+      "path": "erdos302_reference_prototype/erdos302_record_cert.json",
+      "sha256": "d8a8447e10cc321b45ce4c60222759a28baca498da7185c6f034a00688bad5f1",
+      "bytes": 2616927
+    },
+    {
+      "path": "erdos302_reference_prototype/erdos302_record_cert.lean",
+      "sha256": "348427e92988db96458e442a39d2f5c99dbdc1b93defa71248c31738c77b751c",
+      "bytes": 988663
+    },
+    {
+      "path": "erdos302_reference_prototype/una1_unified_scale_invariant_density_kernel.lean",
+      "sha256": "d3411b6afc3a1653b9db20695246bac3d09e0dda875e38401aef407c0c3b205e",
+      "bytes": 36870
+    },
+    {
+      "path": "notebooks/colab_breakthrough_1_autonomous_gadget_miner.ipynb",
+      "sha256": "47dfed028955058016103447a7e6f51148672cd9a7a4b14a52ba0d1aeb75619b",
+      "bytes": 3105
+    },
+    {
+      "path": "notebooks/colab_breakthrough_2_two_sided_brackets.ipynb",
+      "sha256": "115e6ab0a7f95a2d9e5ed65bffb8c18c4ec621aafd4bd3aa0bf18763a235489b",
+      "bytes": 2354
+    },
+    {
+      "path": "notebooks/colab_breakthrough_3_modular_additive_kernel.ipynb",
+      "sha256": "c4cc0eeb9fa199883ebc8fcb4ecad17a5396257a69b06212a9db8d98f0ae43fa",
+      "bytes": 2404
+    },
+    {
+      "path": "notebooks/colab_breakthrough_4_qecc_coding_farkas.ipynb",
+      "sha256": "5604bdf3f001620fb3571cc034ca8a30f08bca49bc3359d5e33bf22a2db74fe4",
+      "bytes": 2379
+    },
+    {
+      "path": "notebooks/colab_unified_4problem_density_kernel.ipynb",
+      "sha256": "1c00d0e772766512a51b74a07800d1aa7d59f3e0a2ed16b55779e8f2b910945a",
+      "bytes": 2400
+    },
+    {
+      "path": "notebooks/una1_erdos302_and_301_frontier_colab.ipynb",
+      "sha256": "710687f53e8a1303362588c7fb157797f2b2b5b44a32563f872d11a8082cea46",
+      "bytes": 18577
+    },
+    {
+      "path": "notebooks/una_erdos301_and_lean4_verification.ipynb",
+      "sha256": "a3440e70a83720671bb8063476058331fa404f7e53def44c297ff1c230082eb6",
+      "bytes": 11537
+    },
+    {
+      "path": "notebooks/una_erdos301_and_native_lean4_prover_briefing.md",
+      "sha256": "102e5fbafc7e5efe8749900ed0332892007d2eec73c1731e17c25db49cded069",
+      "bytes": 13541
+    },
+    {
+      "path": "proofs/una1_v3_erdos301_m7207200_01.lean",
+      "sha256": "d00b118ec04c1645da6b8daeacc4e0a66a0737a316837ae0028256c818e047d8",
+      "bytes": 15901
+    },
+    {
+      "path": "proofs/una1_v3_erdos302_prime_chain_084479.lean",
+      "sha256": "05d71c0ce97ca0f90f7dde143876bb5968b531864d5b61d3fa01881c624b847f",
+      "bytes": 10252
+    },
+    {
+      "path": "proofs/una_campaign02_grazing_theorem.lean",
+      "sha256": "d9a9ae1ec897a1148b0fdf33301ea9c5d030134b24ba8bb5fb298729407d1719",
+      "bytes": 2020
+    },
+    {
+      "path": "proofs/una_erdos301_lower_half.lean",
+      "sha256": "4ab296888352e4b52e3c464272d7c240ac9008669ccbc2fe9d6b196e21f6d3d1",
+      "bytes": 8923
+    },
+    {
+      "path": "receipts/una1_v3_erdos301_m7207200_01.json",
+      "sha256": "6ff25b7ef3fad69fbf6aa74b2de6059acf82366481cb82b81a194cfefb452c9b",
+      "bytes": 3988
+    },
+    {
+      "path": "receipts/una1_v3_erdos302_below_08488_11.json",
+      "sha256": "ffa37c4419d7116dcf9d467156e761e20f028c716cfb454c045675939f8fdf08",
+      "bytes": 8156
+    },
+    {
+      "path": "receipts/una1_v3_erdos302_continuous_09.json",
+      "sha256": "61c5d8073443febeb6496adfb5cf3707506ff7aae549ab61a0bc63c23e35b018",
+      "bytes": 8117
+    },
+    {
+      "path": "receipts/una1_v3_erdos302_dense_push_03.json",
+      "sha256": "86b093532968b82a51c562c5629ebca4685a058d986e998f694b05f05999d6c8",
+      "bytes": 6231
+    },
+    {
+      "path": "receipts/una1_v3_erdos302_farkas_chain_15.json",
+      "sha256": "ed13481d6ddc658279b37e07a0f340b97555ad21c409a0531fcc0bbdb1c431d4",
+      "bytes": 2844
+    },
+    {
+      "path": "receipts/una1_v3_erdos302_witness_export_14.json",
+      "sha256": "26fc724d41cbf5fe5085f08241b928d9265176696cb5999d63afe737dbb29f41",
+      "bytes": 269162
+    },
+    {
+      "path": "receipts/una1_v3_native_frontier_receipts_20261221.json",
+      "sha256": "26a9d10be1c22e3eea3536104af765e96b15469f7d38540047b62cdca6c2d431",
+      "bytes": 6138
+    },
+    {
+      "path": "verify_receipts.py",
+      "sha256": "19b19c7e7535d401b3de8e8afa8af02b604fe134af757df7341bdb63fdec976c",
+      "bytes": 9380
+    }
+  ],
+  "public_scope": "PROOFS_AND_RECEIPTS_ONLY_NO_SOLVER_CODE"
+}

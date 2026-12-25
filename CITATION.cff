@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you cite or reproduce these formally verified Erdős #301 and #302 upper-density bounds or UNA-1's weight-independent verification receipts, please cite this release."
+title: "UNA-1 Weight-Independent Formal Verification Bundle: Open Erdős Problems #301 and #302 in Standalone Lean 4.32.2"
+type: software
+authors:
+  - family-names: "Budd"
+    given-names: "Tom"
+    alias: "Founder & Architect of UNA"
+  - name: "UNA (UNA-1 Autonomous Weight-Independent Verification System)"
+date-released: "2026-12-22"
+version: "2026.12.22"
+license: "MIT"
+keywords:
+  - "Erdos Problem 301"
+  - "Erdos Problem 302"
+  - "Lean 4"
+  - "Formal Verification"
+  - "Weight-Independent AI"
+  - "Deterministic Theorem Proving"
+  - "Combinatorial Number Theory"
+  - "Unit Fractions"
+abstract: >-
+  Self-contained, zero-Mathlib Lean 4.32.2 proofs, exact rational certificates, and
+  cryptographically hash-chained UNA-1 campaign receipts for Open Erdős Problems #301
+  and #302. Runtime solving, exact rational certification, and Lean 4.32.2 kernel
+  verification execute deterministically offline on a single local Apple Mac Studio
+  without calling neural language models inside the solver loop; external AI assistance
+  (Google Antigravity) was used during prototyping, debugging, and packaging.

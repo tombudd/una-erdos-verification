@@ -1,0 +1,360 @@
+{
+  "schema": "UNA1_AUTONOMOUS_GADGET_MINER_V1",
+  "total_gadgets_mined": 9,
+  "gadgets": [
+    {
+      "kind": "erdos_302",
+      "verts": [
+        2,
+        3,
+        4,
+        6,
+        12
+      ],
+      "edges": [
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          12
+        ],
+        [
+          4,
+          6,
+          12
+        ]
+      ],
+      "ip_min_drop": 2,
+      "lp_min_drop": 1.5,
+      "integrality_gap": 0.5,
+      "max_keep": 3
+    },
+    {
+      "kind": "erdos_302",
+      "verts": [
+        5,
+        6,
+        10,
+        15,
+        30
+      ],
+      "edges": [
+        [
+          5,
+          6,
+          30
+        ],
+        [
+          6,
+          10,
+          15
+        ],
+        [
+          10,
+          15,
+          30
+        ]
+      ],
+      "ip_min_drop": 2,
+      "lp_min_drop": 1.5,
+      "integrality_gap": 0.5,
+      "max_keep": 3
+    },
+    {
+      "kind": "erdos_302",
+      "verts": [
+        4,
+        6,
+        9,
+        12,
+        18,
+        36
+      ],
+      "edges": [
+        [
+          4,
+          6,
+          12
+        ],
+        [
+          6,
+          9,
+          18
+        ],
+        [
+          9,
+          12,
+          36
+        ],
+        [
+          12,
+          18,
+          36
+        ]
+      ],
+      "ip_min_drop": 2,
+      "lp_min_drop": 1.666667,
+      "integrality_gap": 0.333333,
+      "max_keep": 4
+    },
+    {
+      "kind": "gp3_free",
+      "verts": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "edges": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          16
+        ],
+        [
+          1,
+          8,
+          64
+        ],
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          2,
+          8,
+          32
+        ],
+        [
+          4,
+          8,
+          16
+        ],
+        [
+          4,
+          16,
+          64
+        ],
+        [
+          8,
+          16,
+          32
+        ],
+        [
+          16,
+          32,
+          64
+        ]
+      ],
+      "ip_min_drop": 3,
+      "lp_min_drop": 2.333333,
+      "integrality_gap": 0.666667,
+      "max_keep": 4
+    },
+    {
+      "kind": "gp3_free",
+      "verts": [
+        1,
+        4,
+        8,
+        16,
+        64
+      ],
+      "edges": [
+        [
+          1,
+          4,
+          16
+        ],
+        [
+          1,
+          8,
+          64
+        ],
+        [
+          4,
+          8,
+          16
+        ],
+        [
+          4,
+          16,
+          64
+        ]
+      ],
+      "ip_min_drop": 2,
+      "lp_min_drop": 1.666667,
+      "integrality_gap": 0.333333,
+      "max_keep": 3
+    },
+    {
+      "kind": "gp3_free",
+      "verts": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        64
+      ],
+      "edges": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          16
+        ],
+        [
+          1,
+          8,
+          64
+        ],
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          4,
+          8,
+          16
+        ],
+        [
+          4,
+          16,
+          64
+        ]
+      ],
+      "ip_min_drop": 2,
+      "lp_min_drop": 1.666667,
+      "integrality_gap": 0.333333,
+      "max_keep": 4
+    },
+    {
+      "kind": "hp3_free",
+      "verts": [
+        3,
+        5,
+        9,
+        15,
+        45
+      ],
+      "edges": [
+        [
+          3,
+          5,
+          15
+        ],
+        [
+          5,
+          9,
+          45
+        ],
+        [
+          9,
+          15,
+          45
+        ]
+      ],
+      "ip_min_drop": 2,
+      "lp_min_drop": 1.5,
+      "integrality_gap": 0.5,
+      "max_keep": 3
+    },
+    {
+      "kind": "hp3_free",
+      "verts": [
+        4,
+        6,
+        9,
+        12,
+        18
+      ],
+      "edges": [
+        [
+          4,
+          6,
+          12
+        ],
+        [
+          6,
+          9,
+          18
+        ],
+        [
+          9,
+          12,
+          18
+        ]
+      ],
+      "ip_min_drop": 2,
+      "lp_min_drop": 1.5,
+      "integrality_gap": 0.5,
+      "max_keep": 3
+    },
+    {
+      "kind": "hp3_free",
+      "verts": [
+        6,
+        9,
+        10,
+        18,
+        30,
+        90
+      ],
+      "edges": [
+        [
+          6,
+          9,
+          18
+        ],
+        [
+          6,
+          10,
+          30
+        ],
+        [
+          10,
+          18,
+          90
+        ],
+        [
+          18,
+          30,
+          90
+        ]
+      ],
+      "ip_min_drop": 2,
+      "lp_min_drop": 1.666667,
+      "integrality_gap": 0.333333,
+      "max_keep": 4
+    }
+  ],
+  "lean_verification": {
+    "lean_path": "<local-workstation-path>",
+    "lean_sha256": "b9bbf67905ef096a8b13c6a9735dfb18b230570ca76406149f4f32f6b44c24c3",
+    "returncode": 0,
+    "elapsed_s": 0.397,
+    "stdout": "'UNA1MinedGadgets.mined_hp3_free_gadget_8' depends on axioms: [propext, Quot.sound]",
+    "stderr": "",
+    "gadgets_kernel_verified": 9,
+    "kernel_verified": true
+  }
+}

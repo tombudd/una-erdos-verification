@@ -1,0 +1,616 @@
+{
+  "contribution_provenance_class": "EXTERNALLY_ASSISTED_REFERENCE_PROTOTYPE",
+  "lean4_bin": "<local-workstation-path>",
+  "lean4_version": "Lean (version 4.32.2, arm64-apple-darwin24.6.0, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)",
+  "llm_invoked": false,
+  "qwen_used": false,
+  "receipt_sha256": "210f44b6c67a32f2729241f2bb739f27d2ed77a4d1e97e4703e18155bddf1741",
+  "results": [
+    {
+      "axiom_audit_output": "'egyptian_sylvester_split_a1' depends on axioms: [propext, Quot.sound]",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "conjecture_id": "egyptian_sylvester_a1",
+      "counterexample": null,
+      "description": "Sylvester unit-fraction split 1/n = 1/(n+1) + 1/(n*(n+1)) in cleared Nat form",
+      "family": "egyptian_fraction",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 60,
+      "lean_file": "generated_proofs/egyptian_sylvester_split_a1.lean",
+      "lean_file_sha256": "07c4a4d8a27383fea37909eb052f3117b5be10345efe09541176ce0e87790047",
+      "record_sha256": "badda01188c9c5f46f54e250bf245da8c7caf9c2ec1a0764937d50ed7fe2eade",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | b ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "SIMP_NO_PROGRESS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: `simp` made no progress",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 3,
+          "strategy": "nat_algebra_distrib_omega"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "egyptian_sylvester_split_a1",
+      "winning_strategy": "nat_algebra_distrib_omega"
+    },
+    {
+      "axiom_audit_output": "'egyptian_sylvester_split_a2' depends on axioms: [propext]",
+      "axioms": [
+        "propext"
+      ],
+      "conjecture_id": "egyptian_sylvester_a2",
+      "counterexample": null,
+      "description": "Parametric Egyptian-fraction split 1/n = 1/(n+2) + 2/(n*(n+2)) in cleared Nat form (a=2)",
+      "family": "egyptian_fraction",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 60,
+      "lean_file": "generated_proofs/egyptian_sylvester_split_a2.lean",
+      "lean_file_sha256": "feaf9c36bb9bfe7f5bdfa6148d3aa7311a2cbcfcee85fe656a5636f22c2347cf",
+      "record_sha256": "c01dc3ffcd016429ec9608e17d106be681a47231934ca0a7e2f9f2ed85f0a77c",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | b ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "SIMP_NO_PROGRESS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: `simp` made no progress",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 3,
+          "strategy": "nat_algebra_distrib_omega"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "egyptian_sylvester_split_a2",
+      "winning_strategy": "nat_algebra_distrib_omega"
+    },
+    {
+      "axiom_audit_output": "'egyptian_sylvester_split_a3' depends on axioms: [propext]",
+      "axioms": [
+        "propext"
+      ],
+      "conjecture_id": "egyptian_sylvester_a3",
+      "counterexample": null,
+      "description": "Parametric Egyptian-fraction split 1/n = 1/(n+3) + 3/(n*(n+3)) in cleared Nat form (a=3)",
+      "family": "egyptian_fraction",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 60,
+      "lean_file": "generated_proofs/egyptian_sylvester_split_a3.lean",
+      "lean_file_sha256": "3ac72c3904f7e0b97b772f5c2a020e45777ab0275bde4405e306763c729578ec",
+      "record_sha256": "66f6c0eb8650b3b8a7780f16236f020fe98ff6e9a96b16ccf49820020fc52676",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | b ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "SIMP_NO_PROGRESS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: `simp` made no progress",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 3,
+          "strategy": "nat_algebra_distrib_omega"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "egyptian_sylvester_split_a3",
+      "winning_strategy": "nat_algebra_distrib_omega"
+    },
+    {
+      "axioms": [],
+      "conjecture_id": "egyptian_false_coeff_a2",
+      "counterexample": {
+        "n": 1
+      },
+      "description": "False Egyptian-fraction perturbation with mismatched numerator coefficient",
+      "family": "egyptian_fraction",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": false,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 1,
+      "lean_file": null,
+      "lean_file_sha256": null,
+      "record_sha256": "ef0ce13ee8598fe3ae3cd38981e2ade07c16fefa38f45bbb6ebf8224a2637288",
+      "repair_rounds": [],
+      "status": "REFUTED_COUNTEREXAMPLE",
+      "theorem_name": "egyptian_false_coeff_a2",
+      "winning_strategy": null
+    },
+    {
+      "axiom_audit_output": "'modular_gcd_shift_period' depends on axioms: [propext, Quot.sound]",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "conjecture_id": "modular_gcd_shift_period",
+      "counterexample": null,
+      "description": "GCD shift invariance: gcd(b + M, M) = gcd(b, M)",
+      "family": "modular_periodicity",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 600,
+      "lean_file": "generated_proofs/modular_gcd_shift_period.lean",
+      "lean_file_sha256": "0df0004c6ea3773c8ca16c2705a57554c59ec65914eb87cf7c15ad1df67d4829",
+      "record_sha256": "e188152a5a71352f0f8dbab19292f15cfaaf1ac3f244b3f4c4d9b7777aecdaab",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | c ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "modular_gcd_shift_period",
+      "winning_strategy": "modular_gcd_simp"
+    },
+    {
+      "axiom_audit_output": "'modular_residue_k_period' depends on axioms: [propext]",
+      "axioms": [
+        "propext"
+      ],
+      "conjecture_id": "modular_residue_k_period",
+      "counterexample": null,
+      "description": "Modular periodicity under multiple shifts: (b + k * M) % M = b % M",
+      "family": "modular_periodicity",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 1152,
+      "lean_file": "generated_proofs/modular_residue_k_period.lean",
+      "lean_file_sha256": "6c12f2f7c9eeb9a916c909cbb6213dacdba38789f3d4e21a406dd2301f3be3aa",
+      "record_sha256": "1f199ddb0927fd84cee858ed4bddd36e31bbf255df817a7777bb6762229bc470",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | c ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "modular_residue_k_period",
+      "winning_strategy": "modular_gcd_simp"
+    },
+    {
+      "axiom_audit_output": "'modular_add_congruence' depends on axioms: [propext]",
+      "axioms": [
+        "propext"
+      ],
+      "conjecture_id": "modular_add_congruence",
+      "counterexample": null,
+      "description": "Modular addition homomorphism: (a + b) % M = ((a % M) + (b % M)) % M",
+      "family": "modular_periodicity",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 1000,
+      "lean_file": "generated_proofs/modular_add_congruence.lean",
+      "lean_file_sha256": "d3b690e754c80a5fdfde0fab82b6dcd7db4e2e079084e60292976a4b79c4336d",
+      "record_sha256": "12a6aa792f5ffa7696818b7c4c68ed81551db6475b6aac48828e591dc78b0413",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | d ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "modular_add_congruence",
+      "winning_strategy": "modular_gcd_simp"
+    },
+    {
+      "axioms": [],
+      "conjecture_id": "modular_false_unit_shift",
+      "counterexample": {
+        "M": 2,
+        "b": 0
+      },
+      "description": "False modular invariance: (b + 1) % M = b % M for M >= 1",
+      "family": "modular_periodicity",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": false,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 2,
+      "lean_file": null,
+      "lean_file_sha256": null,
+      "record_sha256": "fda579476546507fbb2658e1e4d6e50c57cbbfad62cb0853313e5c038c06148f",
+      "repair_rounds": [],
+      "status": "REFUTED_COUNTEREXAMPLE",
+      "theorem_name": "modular_false_unit_shift",
+      "winning_strategy": null
+    },
+    {
+      "axiom_audit_output": "'triangular_sum_closed_form' depends on axioms: [propext, Quot.sound]",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "conjecture_id": "induction_triangular_sum",
+      "counterexample": null,
+      "description": "Closed form of triangular sum: 2 * triSum n = n * (n + 1)",
+      "family": "arithmetic_induction",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 61,
+      "lean_file": "generated_proofs/triangular_sum_closed_form.lean",
+      "lean_file_sha256": "44b57cedfdc5dadc44828600f4a122290e1c24066d5350f7777c48d7c9225fd4",
+      "record_sha256": "89d8d091b72bc4241a9e5688ef1367a9e7758cff4830a1c860a9a81f599381be",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:12:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | b ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "SIMP_NO_PROGRESS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:12:2: error: `simp` made no progress",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        },
+        {
+          "error_class": "UNSOLVED_GOALS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:11:34: error: unsolved goals | n : Nat | ⊢ triSum n * 2 = n * n + n",
+          "round": 3,
+          "strategy": "nat_algebra_distrib_omega"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 4,
+          "strategy": "induction_algebra_omega[n]"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "triangular_sum_closed_form",
+      "winning_strategy": "induction_algebra_omega[n]"
+    },
+    {
+      "axiom_audit_output": "'odd_sum_equals_square' depends on axioms: [propext, Quot.sound]",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "conjecture_id": "induction_odd_sum_square",
+      "counterexample": null,
+      "description": "Sum of first n odd numbers equals n^2: oddSum n = n * n",
+      "family": "arithmetic_induction",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 61,
+      "lean_file": "generated_proofs/odd_sum_equals_square.lean",
+      "lean_file_sha256": "7e7b62516753b6221a5df4bfc02b660f842e022621ca34d6caf46c7b712c5241",
+      "record_sha256": "d5023214095be7c152ca88eb0826cb4a6871d32f75ac8d27d7523db201a9078b",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:12:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | b ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "SIMP_NO_PROGRESS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:12:2: error: `simp` made no progress",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        },
+        {
+          "error_class": "SIMP_NO_PROGRESS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:12:2: error: `simp` made no progress",
+          "round": 3,
+          "strategy": "nat_algebra_distrib_omega"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 4,
+          "strategy": "induction_algebra_omega[n]"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "odd_sum_equals_square",
+      "winning_strategy": "induction_algebra_omega[n]"
+    },
+    {
+      "axioms": [],
+      "conjecture_id": "induction_false_triangular_offset",
+      "counterexample": {
+        "n": 0
+      },
+      "description": "False triangular sum formula: 2 * triSum n = n * n + 1",
+      "family": "arithmetic_induction",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": false,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 1,
+      "lean_file": null,
+      "lean_file_sha256": null,
+      "record_sha256": "f1f58a2c6936ba8d0c275c19f0092473663c193465dd2abeb62671c49b18bec8",
+      "repair_rounds": [],
+      "status": "REFUTED_COUNTEREXAMPLE",
+      "theorem_name": "triangular_sum_false_offset",
+      "winning_strategy": null
+    },
+    {
+      "axiom_audit_output": "'periodic_block_finite_density_bound' depends on axioms: [propext, Quot.sound]",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "conjecture_id": "density_periodic_block_finite_bound",
+      "counterexample": null,
+      "description": "Finite periodic-block count bound: for M >= 1 and r <= M, (N / M) * r + c <= N + c",
+      "family": "asymptotic_density",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 15600,
+      "lean_file": "generated_proofs/periodic_block_finite_density_bound.lean",
+      "lean_file_sha256": "d5b19022ca7f70516ffe9b1bacd790dc10d278078ab8d71ab50c9c8b801bb6ad",
+      "record_sha256": "e102e0b606c2e92aeedee9f0ee2aca2ad8bae94afac33c39a2db44cbb9a64f52",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | f ≥ 0",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "UNSOLVED_GOALS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:7:31: error: unsolved goals | N M r c : Nat | hM : M ≥ 1",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        },
+        {
+          "error_class": "UNSOLVED_GOALS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:7:31: error: unsolved goals | N M r c : Nat | hM : M ≥ 1",
+          "round": 3,
+          "strategy": "nat_algebra_distrib_omega"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 4,
+          "strategy": "div_mul_monotonicity_decomp"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "periodic_block_finite_density_bound",
+      "winning_strategy": "div_mul_monotonicity_decomp"
+    },
+    {
+      "axiom_audit_output": "'periodic_block_asymptotic_upper_limit' depends on axioms: [propext]",
+      "axioms": [
+        "propext"
+      ],
+      "conjecture_id": "density_asymptotic_upper_limit",
+      "counterexample": null,
+      "description": "Exact Nat epsilon-N asymptotic upper density limit: for any counting function S with S(N) <= (N / M) * r + M (M >= 1, r <= M) and precision k >= 1, there exists N0 such that for all N >= N0, S(N)/N <= r/M + 1/k (cleared as k * (M * S N) <= k * (r * N) + M * N)",
+      "family": "asymptotic_density",
+      "gate_record": {
+        "asymptotic_limit_formalized": true,
+        "core_axioms_only": true,
+        "lean4_exit_zero": true,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 1248,
+      "lean_file": "generated_proofs/periodic_block_asymptotic_upper_limit.lean",
+      "lean_file_sha256": "c886e02008cf24b604a02dc47fef5574423666a660c7eaa71cc4f7f1eff10137",
+      "record_sha256": "553fc6249f1eb6beb92c80a85336d98739c6e8ce3e2f3c9b1338c4d20c5c2d3e",
+      "repair_rounds": [
+        {
+          "error_class": "OMEGA_FAILED",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:8:2: error: omega could not prove the goal: | a possible counterexample may satisfy the constraints | c ≥ 1",
+          "round": 1,
+          "strategy": "omega_direct"
+        },
+        {
+          "error_class": "UNSOLVED_GOALS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:7:75: error: unsolved goals | S : Nat → Nat | M r k : Nat",
+          "round": 2,
+          "strategy": "modular_gcd_simp"
+        },
+        {
+          "error_class": "UNSOLVED_GOALS",
+          "exit_code": 1,
+          "kernel_excerpt": "<lean_candidate>.lean:7:75: error: unsolved goals | S : Nat → Nat | M r k : Nat",
+          "round": 3,
+          "strategy": "nat_algebra_distrib_omega"
+        },
+        {
+          "error_class": "NONE",
+          "exit_code": 0,
+          "kernel_excerpt": "",
+          "round": 4,
+          "strategy": "asymptotic_witness_decomp"
+        }
+      ],
+      "status": "PROVED_AND_AUDITED",
+      "theorem_name": "periodic_block_asymptotic_upper_limit",
+      "winning_strategy": "asymptotic_witness_decomp"
+    },
+    {
+      "axioms": [],
+      "conjecture_id": "density_false_boundary_omission",
+      "counterexample": {
+        "M": 1,
+        "N": 1,
+        "r": 1
+      },
+      "description": "False density bound ignoring boundary slack: (N / M) * r + M <= N",
+      "family": "asymptotic_density",
+      "gate_record": {
+        "asymptotic_limit_formalized": false,
+        "core_axioms_only": true,
+        "lean4_exit_zero": false,
+        "zero_llm_zero_qwen": true,
+        "zero_of_reduce_bool": true,
+        "zero_sorry": true
+      },
+      "grid_points_tested": 2,
+      "lean_file": null,
+      "lean_file_sha256": null,
+      "record_sha256": "c72001329d9f6614827333a47b5514c81106e02e1854de36f4140ba6e5eac31c",
+      "repair_rounds": [],
+      "status": "REFUTED_COUNTEREXAMPLE",
+      "theorem_name": "periodic_block_false_no_slack",
+      "winning_strategy": null
+    }
+  ],
+  "schema": "UNA_AUTONOMOUS_LEAN4_CEGIS_DISCOVERY_RECEIPT_V0_1",
+  "summary": {
+    "asymptotic_limit_theorems_proved": 1,
+    "failed_or_held": 0,
+    "multi_round_kernel_repairs": 10,
+    "proved_and_audited": 10,
+    "refuted_by_counterexample": 4,
+    "total_conjectures": 14,
+    "total_kernel_repair_rounds": 31
+  },
+  "zero_llm_zero_qwen": true
+}

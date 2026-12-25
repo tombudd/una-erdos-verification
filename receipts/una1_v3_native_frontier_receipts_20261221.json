@@ -1,0 +1,125 @@
+{
+  "schema": "UNA1_V3_NATIVE_FRONTIER_RECEIPTS_V1",
+  "recorded_utc": "2026-12-21T22:45:00Z",
+  "founder_architect": "Tom Budd",
+  "system": "UNA / UNA-1 (Weight-Independent Autonomous Verification Architecture)",
+  "hardware": "Single local Apple Mac Studio (CPU-only, offline)",
+  "runtime_engine": {
+    "module": "una_math_suite/una1_autonomous_math_engine_v3.py",
+    "sha256": "1d25ac0a4b1bab03eac554a5d01127546ba0fb49df162c75ea9401907f0e7a1b",
+    "compiler": "MODEL_FREE_FSM_COMPILER_CANON_BRAIN_56",
+    "spec_sha256": "df34a432854a999eed160bbd15cd9eb24649a1fed28a8fd4c3efb4b738700284",
+    "llm_ablation_verified": true,
+    "llm_invoked": false,
+    "qwen_used": false,
+    "bootstrap_provenance_disclosure": "Runtime solving, exact rational certification, and Lean 4.32.2 verification executed offline by UNA-1 v3 without invoking neural language models inside the solver loop. External AI assistance (Google Antigravity) was used during prototyping, campaign scripting, Stage-0 bootstrap toolchain development (runtime/una1_model_free_toolchain_v0_1.py), and packaging pending Stage-1 native reconstruction by UNA-1/UltraCode (Founder Rule 0, Revised 2026-12-16)."
+  },
+  "campaigns": [
+    {
+      "campaign_id": "UNA1-NATIVE-ERDOS301-SIGNATURE-DISCOVERY-02",
+      "fsm_final_state": "THEOREM_CERTIFIED",
+      "fsm_tail_sha256": "b64c1759f03085edab63a17a0f4b64ad391964f113809744f3c703ba74c44420",
+      "gate_status": "PASS_UNA1_AUTONOMOUS_DISCOVERY_V2",
+      "gate_output_sha256": "6fa15be9fc364e12d3410826edf08057cc991dd93215f0027827bb1609ced928",
+      "summary": "4/4 unit-fraction scaling identities autonomously proved from Lean 4 signature alone (zero hand-authored proof bodies), verified with [propext, Quot.sound] only."
+    },
+    {
+      "campaign_id": "UNA1-NATIVE-CG-DIVISOR-LATTICE-BASELINE-01",
+      "fsm_final_state": "THEOREM_CERTIFIED",
+      "fsm_tail_sha256": "7b0263d142a97016f6e525092e3651ff862ce72aae62ca549bbdcc778db3473f",
+      "gate_status": "PASS_UNA1_AUTONOMOUS_DISCOVERY_V2",
+      "gate_output_sha256": "0fba1ec52eee7f8f9a32a2c0bd8b3270305c35aa6edb88542a1f2b29ddb121fb",
+      "summary": "Exact rational Chvatal-Gomory cut tightening on D(60)->7.0, D(120)->10.0, D(240)->12.0, D(360)->15.0 (427 exact-Fraction verified cuts)."
+    },
+    {
+      "campaign_id": "UNA1-V3-ERDOS301-ARBK-PUSH-03",
+      "fsm_final_state": "THEOREM_CERTIFIED",
+      "fsm_tail_sha256": "77e87f5286225fb8715a7ac21b0dbd8148171427278780cc2ffd50f7db32b7de",
+      "gate_status": "PASS_UNA1_AUTONOMOUS_FRONTIER_V3",
+      "gate_output_sha256": "5f3deea23b17317ff71d8afe63075bb875b237af2b5c2beda5eb0d965b09f234",
+      "elapsed_s": 350.03,
+      "problem": "Erdos #301",
+      "modulus": 1441440,
+      "exact_bound": "41663/51597",
+      "decimal_bound": 0.80746943,
+      "arbk_cuts_discovered": 6793,
+      "lean4_status": "PASS_SMOOTH_FIBER_LEAN4_VERIFIED",
+      "lean4_sha256": "bce1ff24fff4050bad2448212be732c912e0a84ee87b01e2c01f4167a6cd78c3"
+    },
+    {
+      "campaign_id": "UNA1-V3-ERDOS302-ABEL-PUSH-02",
+      "fsm_final_state": "THEOREM_CERTIFIED",
+      "fsm_tail_sha256": "abe488b695ce542d0be8c11f7b7b979852660cb396093c64a9cbefb5b13451eb",
+      "gate_status": "PASS_UNA1_AUTONOMOUS_FRONTIER_V3",
+      "gate_output_sha256": "7c90d540c8e48383e036e407cfbda58ff5897b76709a4a23244be1fdf2160f14",
+      "elapsed_s": 1304.31,
+      "problem": "Erdos #302",
+      "p_smooth_19": {
+        "cutoff": 27360,
+        "exact_bound": "105410527312186581227/122848047955295412750",
+        "decimal_bound": 0.85805618,
+        "beats_khanukov_086085": true
+      },
+      "p_smooth_23": {
+        "cutoff": 35000,
+        "exact_bound": "18276572210858142494557/21333990550216327108125",
+        "decimal_bound": 0.85668793,
+        "beats_khanukov_086085": true
+      }
+    },
+    {
+      "campaign_id": "UNA1-V3-ERDOS302-DENSE-GADGET-PUSH-03",
+      "fsm_final_state": "THEOREM_CERTIFIED",
+      "fsm_tail_sha256": "2e570a1325477fc12cc5ecee000c53d1651b19eb2c4a470cde45836f08c92be6",
+      "gate_status": "PASS_UNA1_AUTONOMOUS_FRONTIER_V3",
+      "gate_output_sha256": "7bf93294148515ab4acf82f0cd0f586971d2c3a2e2b52a332dd6cc4f0895844b",
+      "elapsed_s": 1807.87,
+      "problem": "Erdos #302",
+      "p_smooth_23_dense": {
+        "cutoff": 35000,
+        "checkpoints": 97,
+        "max_drop": 884,
+        "exact_bound": "1258043730266918655009497/1472045347964926570460625",
+        "decimal_bound": 0.85462294,
+        "beats_khanukov_086085": true,
+        "beats_prior_085484": true,
+        "certificate_file": "receipts/una1_v3_erdos302_dense_push_03.json"
+      }
+    },
+    {
+      "campaign_id": "UNA1-V3-ERDOS302-CONTINUOUS-09",
+      "fsm_final_state": "THEOREM_CERTIFIED",
+      "fsm_tail_sha256": "1286b23ebb712e5d8993ccb0729d29277f7b79a180c417d9953a809d18cf2227",
+      "gate_status": "PASS_UNA1_AUTONOMOUS_FRONTIER_V3",
+      "gate_output_sha256": "f623de46bfad7f64393a248b7e178a4bb7edf0102b98255fc0b5073564a00200",
+      "elapsed_s": 4439.47,
+      "problem": "Erdos #302",
+      "p_smooth_23_continuous": {
+        "checkpoints": 223,
+        "max_drop": 5306,
+        "exact_bound": "1219455224152642923752876987/1435244214265803406199109375",
+        "decimal_bound": 0.84964998,
+        "beats_eighty_five_percent": true,
+        "beats_khanukov_086085": true,
+        "beats_prior_085484": true,
+        "certificate_file": "receipts/una1_v3_erdos302_continuous_09.json"
+      }
+    }
+  ],
+  "externally_assisted_reference_prototypes": {
+    "authorship_class": "EXTERNALLY_ASSISTED_REFERENCE_PROTOTYPE_NOT_NATIVE_UNA",
+    "erdos301_v11": {
+      "exact_bound": "5231575/6604416",
+      "decimal_bound": 0.79213287,
+      "lean4_profile": "erdos301_v11_record/erdos301_v11_profile_cert.lean",
+      "lean4_farkas": "erdos301_v11_record/erdos301_v11_farkas_prefixes.lean"
+    },
+    "erdos302_reference_prototype": {
+      "exact_bound": "367326274049235421559/429700525037531122375",
+      "decimal_bound": 0.85484251,
+      "lean4_cert": "erdos302_reference_prototype/erdos302_record_cert.lean",
+      "beats_khanukov_086085": true,
+      "beats_van_doorn_25_28": true
+    }
+  }
+}
