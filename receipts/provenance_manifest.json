@@ -292,8 +292,8 @@
   "files": [
     {
       "path": "CITATION.cff",
-      "sha256": "50710e042772bb8423399aa7e0a418a7c5417bd7a8879185e35ddee228760785",
-      "bytes": 1277
+      "sha256": "1ace1b5c4ae85cbb55879b27764a093c0201d24cd13a4f22fa9f069a21a82b47",
+      "bytes": 1279
     },
     {
       "path": "ERDOSPROBLEMS_ANNOUNCEMENT.md",

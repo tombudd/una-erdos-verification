@@ -8,7 +8,7 @@ authors:
     alias: "Founder & Architect of UNA"
   - name: "UNA (UNA-1 Autonomous Weight-Independent Verification System)"
 date-released: "2026-12-25"
-version: "2026.12.25"
+version: "2026.12.25.1"
 license: "MIT"
 keywords:
   - "Erdos Problem 301"
