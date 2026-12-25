@@ -48,9 +48,9 @@ Tom Budd, with no language model in the computation itself. Supporting tooling
 was built with outside AI development assistance (Google Antigravity). Solver
 code is kept in a private repository.
 
-Earlier tags `v2026.12.21`, `v2026.12.21.1` and `v2026.12.22` described this work
-as an "all-time best" or "world record". That wording is withdrawn: lower
-bounds had already been reported.
+Earlier tags `v2026.12.21`, `v2026.12.21.1` and `v2026.12.22` overstated the
+ranking of this bound and have been removed: lower bounds had already been
+reported.
 
 Corrections and independent checks are welcome.
 

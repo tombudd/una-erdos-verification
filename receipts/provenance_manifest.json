@@ -307,8 +307,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "ef341010627cd3562b3bbe3acd35193d74cfd569dc9f987e03f821571ae049c8",
-      "bytes": 14821
+      "sha256": "2294e539c30c96e70a344b7a2b18c543bd6f36827f40bd74d34640a5a45fa66e",
+      "bytes": 14793
     },
     {
       "path": "autonomous_lean4_prover_prototype/asymptotic_density_limit.lean",
