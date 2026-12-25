@@ -179,8 +179,11 @@ def main(argv: list[str] | None = None) -> int:
         assert obs_sha == rec["sha256"], f"Receipt SHA-256 mismatch for {rec['path']}: {obs_sha} != {rec['sha256']}"
         extra_receipts_verified += 1
 
+    total_kernel_checked = native_kernel_checked + prototype_kernel_checked + extra_lean_kernel_checked
+    status_str = "PASS_PROVENANCE_VERIFIED" if total_kernel_checked > 0 else "PASS_HASHES_MATCH (Lean not run)"
+
     print(json.dumps({
-        "status": "PASS_PROVENANCE_VERIFIED",
+        "status": status_str,
         "native_lean4_proofs_verified": len(native_entries),
         "native_lean4_kernel_checked": native_kernel_checked,
         "prototype_lean4_proofs_verified": prototype_lean_verified,

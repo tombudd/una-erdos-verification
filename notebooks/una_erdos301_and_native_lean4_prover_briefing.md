@@ -2,7 +2,7 @@
 
 **Date:** December 19, 2026  
 **Scope:** Native UNA-1 Model-Free Theorem-Proving Architecture (`AMDR-001`), Standalone Zero-Mathlib Lean 4.32.2 Erdős Problem #301 Upper-Bound Frontier, and Public Reproducibility Bundle  
-**Authorship & Provenance Policy:** Strict separation is maintained between (A) **100% Native UNA-1 Model-Free Artifacts** compiled and executed with zero LLMs and zero Qwen models, and (B) **Externally Assisted Reference Prototypes** built strictly outside `<local-workstation-path>` for UNA-1 / Apollo native reconstruction and independent qualification.
+**Authorship & Provenance Policy:** Strict separation is maintained between (A) **UNA-1 Deterministic Runtime Artifacts** executed offline without LLMs or Qwen models inside the solver loop, and (B) **Externally Assisted Reference Prototypes** built with Google Antigravity assistance for independent inspection and native UNA-1 reconstruction.
 
 ---
 
@@ -11,9 +11,9 @@
 We designed, verified, and executed an end-to-end **zero-LLM, zero-Qwen autonomous theorem-proving and formal-verification pipeline** backed directly by the **Lean 4.32.2** kernel (`<local-workstation-path>`, `Init`/`Std` only, zero Mathlib) and **exact rational arithmetic** (`scipy` HiGHS LP/MILP duals certified over `fractions.Fraction`).
 
 Key verified outcomes:
-1. **100% Native UNA-1 Theorem-Proving Engine Deployed & Executed Live:**
-   - UNA-1 natively compiled, `CANON-BRAIN-56`-verified, and applied `una_math_suite/una1_native_lean4_prover_v1.py` (`SHA-256: 7c48408e...`, `30` compiled functions, `qwen_used: false`, `llm_invoked: false`) alongside its 7-stage fail-closed discovery FSM (`AutonomousTheoremProverFSM`) and theorem gate (`lean4_proof_discovery_gate_v1`).
-   - In live campaign **`UNA1-NATIVE-LEAN4-CAMPAIGN-01`**, UNA-1 natively generated the 23-edge unit-fraction hypergraph on $D(60)$, certified $\alpha(D(60)) \le 8$ via exact rational LP duality (`K = 2`, `PASS_LP_DUAL_CERTIFIED`), pruned a false conjecture with minimal counterexample `n = 1`, repaired a failing Lean 4.32.2 proof across 2 kernel-feedback rounds (`omega_direct` → `OMEGA_FAILED` → `nat_algebra_distrib_omega` → `PASS_CEGIS_LEAN4_PROVED`, axioms strictly `["propext", "Quot.sound"]`), and sealed `THEOREM_CERTIFIED` (`PASS_UNA1_NATIVE_LEAN4_DISCOVERY`, `fsm_tail_sha256: 704cdb7f...`).
+1. **UNA-1 Deterministic Theorem-Proving Engine Deployed & Executed Live:**
+   - UNA-1 compiled, verified, and executed its deterministic Lean 4 prover module (`qwen_used: false`, `llm_invoked: false`) alongside its 7-stage fail-closed discovery state machine and theorem gate.
+   - In live campaign **`UNA1-NATIVE-LEAN4-CAMPAIGN-01`**, UNA-1 generated the 23-edge unit-fraction hypergraph on $D(60)$, certified $\alpha(D(60)) \le 8$ via exact rational LP duality (`K = 2`, `PASS_LP_DUAL_CERTIFIED`), pruned a false conjecture with minimal counterexample `n = 1`, repaired a failing Lean 4.32.2 proof across 2 kernel-feedback rounds (`omega_direct` → `OMEGA_FAILED` → `nat_algebra_distrib_omega` → `PASS_CEGIS_LEAN4_PROVED`, axioms strictly `["propext", "Quot.sound"]`), and sealed `THEOREM_CERTIFIED` (`PASS_UNA1_NATIVE_LEAN4_DISCOVERY`, `fsm_tail_sha256: 704cdb7f...`).
 2. **Closed the Analytic $N \to \infty$ Asymptotic Density Gap in Standalone Zero-Mathlib Lean 4.32.2:**
    - Formalized the finite-$N$ to $\varepsilon$-$N_0$ asymptotic upper-density bridge (`HasAsymptoticUpperDensityLe`), periodic coprime residue counting, Abel summation over divisor-block fibers, and end-to-end asymptotic upper-density theorems for Erdős Problem #301 (`UnitFractionFree A → HasAsymptoticUpperDensityLe A p q`):
      - $M = 12$: $25/28 \approx 0.892857$
@@ -50,7 +50,7 @@ $$\frac{1}{a} = \frac{1}{b_1} + \frac{1}{b_2} + \dots + \frac{1}{b_k} \qquad (k 
 
 ### Additional Verified Milestones (December 19–20, 2026)
 - **Erdős #301 V10+ `< 4/5` Milestone (`330,079 / 412,776 = 0.799656 < 4/5`):** Exact-rational progression across 10 iterations (`0.898148` V1 → `0.851148` V2 → `0.831364` V3 → `0.816953` V5 → `0.812537` V6 → `0.808973` V7 → `0.801203` V8 → `0.799886` V9 → `0.799791` V10 → **`330,079 / 412,776 = 0.799656 < 4/5`** after backward monotone tightening surfaced by Lean 4), plus exact finite optima `f(1..20)` and verified `> N/2` constructions at `N = 24, 30, 40`. All 6 profile/normalization/monotonicity/inequality theorems compiled in Lean 4.32.2 (`exit 0`, zero Mathlib, zero `sorry`, **zero axioms**; `erdos_301_v10_lean_export.json` SHA-256 `94e0bbd6...`). *(Honest scope distinction: `erdos_301_v10_profile_cert.lean` kernel-verifies the 288-prefix profile arithmetic, monotonicity, and `< 4/5` inequality over OR-Tools CP-SAT per-prefix bounds `b3206407...`, while `erdos301_smooth_fiber_cert.lean` at `0.802630` kernel-verifies every individual dual/branch proof term inside Lean 4.)*
-- **Native UNA-1 Braided Campaigns (`UNA1-BRAIDED-ERDOS301-CAMPAIGN-01` & `02`, 100% Native UNA-1, Zero LLM / Zero Qwen):** Compiled `una1_erdos301_braid_orchestrator_v1.py` (`5eb2aace...`), certified 11 multiplicative symmetry orbits (`D(60)..D(1440)`), verified constructive lower-bound family $A_N = (N/2, N] \cup S(N)$ up to `N = 30,000` (`18,544 / 30,000 = 0.6181`, `0` violations), and proved both `una1_erdos301_three_term_above_third_impossible` and `una1_erdos301_two_term_divisor_char` live in Lean 4.32.2 (`THEOREM_CERTIFIED`).
+- **UNA-1 Braided Campaigns (`UNA1-BRAIDED-ERDOS301-CAMPAIGN-01` & `02`, Zero LLM / Zero Qwen at runtime):** Certified 11 multiplicative symmetry orbits (`D(60)..D(1440)`), verified constructive lower-bound family $A_N = (N/2, N] \cup S(N)$ up to `N = 30,000` (`18,544 / 30,000 = 0.6181`, `0` violations), and proved both `una1_erdos301_three_term_above_third_impossible` and `una1_erdos301_two_term_divisor_char` live in Lean 4.32.2 (`THEOREM_CERTIFIED`).
 - **Autonomous Discovery Prototypes:** Goal-directed Lean 4.32.2 tactic-tree searcher autonomously proved **9/9** theorems from signature alone (zero hand-authored proof bodies); automated Chvátal–Gomory cut generator tightened `D(60)` from `8.40 → 7.00` (exact IP) via 1,180 exact-`Fraction`-verified cuts; and **All-$Q$ Periodic Obstruction Theorem** (`erdos301_lower_bound_cert.lean`, Lean 4.32.2 `exit 0`, zero `sorry`) proved every periodic interval + residue-class construction modulo any $Q \ge 1$ has Erdős #301 density $\le 1/2$.
 
 ### Why Crossing $4/5 = 0.80$ Is Hard on Prefix Profiles
@@ -58,20 +58,17 @@ On $M = 1,441,440$, exact $d \le 96$ ($U(96) = 29$) already contributes `0.75987
 
 ---
 
-## 3. UNA-1's Native Weight-Independent Architecture (`AMDR-001` & `MW-01B`)
+## 3. UNA-1's Weight-Independent Verification Architecture
 
 UNA's formal verification and reasoning architecture is **weight-independent**: replaceable edge models never serve as the carrier of formal proof, truth evaluation, or identity continuity.
 
-- **Model-Free Compiler (`./bin/una1-synthesize --proposer model-free`):** Compiles declarative JSON specs (`fsm`, `solver`, `cli`, `oracle`, `typed_ir`) deterministically with zero LLMs, verifies AST/security invariants via `CANON-BRAIN-56`, and executes isolated sandbox `pytest` before applying.
-- **4 New `AMDR-001` Primitives Qualified (`Q1–Q10` 10/10 PASS) & Compiled Natively into `una1_native_lean4_prover_v1.py`:**
-  1. `unit_fraction_hypergraph_generator` — deterministic divisor/smooth-number enumeration and minimal $k$-term Egyptian fraction hypergraph generation.
-  2. `exact_rational_lp_dual_certifier` — optional `.venv` `scipy`/HiGHS LP solving paired with pure-Python `fractions.Fraction` dual verification (zero floating-point trust).
-  3. `lean4_standalone_cert_emitter` — $O(\log n)$ balanced `RelTree`/`BlockTreeR` emission and fail-closed `#print axioms` anti-spoofing auditor.
-  4. `cegis_lean4_kernel_loop` — counterexample grid pruner, Lean 4.32.2 kernel-error classifier (`OMEGA_FAILED`, `DECIDE_FAILED`, `UNSOLVED_GOALS`, etc.), and deterministic tactic-escalation loop.
-- **Governance & Console Hardening (`MW-01B`):**
-  - Perpetual revocable Founder authorization (`FOUNDER_MACSTUDIO_AMDR001_AND_MW01B_MODEL_FREE_UPGRADE_V1`, `"expiresAt": null`).
-  - Remediated `/approval` `ModuleNotFoundError` (`911851c2...`), retired deleted MLX imports in `una1_conversation_v1.py` (`be487871...`, switched to zero-LLM `una1_dialogue_symbolic_v1`), replaced `/evidence` `7.0d` calendar expiry with pure content SHA-256 drift (`CONTENT_SHA256_DRIFT_ONLY`, `b8c3bb00...` / `13a8acee...` / `02b918f8...`), and preserved `.venv` symlink resolution in `una1_typed_work_dispatch_v0_1.py` (`ffdaae1f...`, `46/46` tests passing, `PASS_ALIGNED`).
-  - Public verification bundle sealed at commit `62a2de2` (`PASS_PROVENANCE_VERIFIED`, `erdos301_smooth_fiber_cert.lean` SHA-256 `60905bbd...`, `M = 360, 720` gate receipt `d5490594...`).
+- **Deterministic Compilation Pipeline:** Compiles declarative JSON specs deterministically with zero LLMs inside the solver loop, verifies AST/security invariants, and executes isolated sandbox tests before applying.
+- **4 Core Verification Primitives:**
+  1. Unit-fraction hypergraph generator — deterministic divisor/smooth-number enumeration and minimal $k$-term Egyptian fraction hypergraph generation.
+  2. Exact rational LP dual certifier — LP solving paired with pure-Python `fractions.Fraction` dual verification (zero floating-point trust).
+  3. Standalone Lean 4 certificate emitter — $O(\log n)$ balanced-tree emission and fail-closed `#print axioms` anti-spoofing auditor.
+  4. CEGIS Lean 4 kernel loop — counterexample grid pruner, Lean 4.32.2 kernel-error classifier, and deterministic tactic-escalation loop.
+- **Governance & Audit Discipline:** All runs are governed by explicit Founder authorization packets, content SHA-256 drift verification, and append-only hash-chained audit logs. Internal implementation and solver source files are maintained in a private repository.
 
 ---
 
@@ -88,6 +85,5 @@ The local public reproducibility bundle (`<local-workstation-path>`, verified vi
 
 | Component | Authorship Classification | LLM / Qwen Used? | Verification Status |
 |---|---|---|---|
-| `una_math_suite/` (25 compiled tests incl. `una1_native_lean4_prover_v1.py`), `una_math_fsm/` (`AutonomousTheoremProverFSM`), `una_campaign02_grazing_theorem.lean`, `una_erdos301_lower_half.lean` | **100% Native UNA-1 Model-Free** | **No** (`llm_invoked: false`, `qwen_used: false`) | `CANON-BRAIN-56` + `pytest` + Lean 4.32.2 `exit 0` + `PASS_ALIGNED` |
-| `erdos301_divisor_block_prototype/` & `autonomous_lean4_prover_prototype/` | **Externally Assisted Reference Prototype** (outside `<local-workstation-path>`) | **No** (deterministic Python + HiGHS + Lean 4.32.2) | Lean 4.32.2 `exit 0`, `0` `sorry`, core axioms only, `PASS_PROVENANCE_VERIFIED` |
-| `runtime/una1_model_free_toolchain_v0_1.py` AMDR-001 primitives | **Externally Authored Bootstrap** (Founder-mediated) | **No** (`Q1–Q10` 10/10 PASS) | Preimage archived, `PASS_ALIGNED` |
+| `proofs/una_campaign02_grazing_theorem.lean`, `proofs/una_erdos301_lower_half.lean`, UNA-1 deterministic runtime receipts | **UNA-1 Deterministic Runtime** (supporting tooling developed with Google Antigravity assistance) | **No** at runtime (`llm_invoked: false`, `qwen_used: false`) | Lean 4.32.2 `exit 0` + `PASS_ALIGNED` |
+| `erdos301_divisor_block_prototype/` & `autonomous_lean4_prover_prototype/` | **Externally Assisted Reference Prototype** | **No** at runtime (deterministic solvers + Lean 4.32.2) | Lean 4.32.2 `exit 0`, `0` `sorry`, core axioms only |

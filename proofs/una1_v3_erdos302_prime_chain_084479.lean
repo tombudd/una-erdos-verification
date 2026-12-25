@@ -1,6 +1,6 @@
 /-
   UNA-1 v3 — Open Erdős Problem #302 Prime-Chain Exact-Rational Certificate
-  Bound: 0.84478948 < 0.8461739827964010 (Kenta Kitamura, PR #6580) < 0.8488 < 0.86085226 < 25/28
+  Bound: 0.84478948 < 0.8461739827964010 (Kenta Kitamura, PR #6580) < 0.86085226 < 9/10 (van Doorn)
   Campaign: UNA1-V3-ERDOS302-WITNESS-EXPORT-14 (P <= 97, 16 prime levels, 1,089 witnesses, 13,607 intervals)
   Witness Ledger SHA-256: 26fc724d41cbf5fe5085f08241b928d9265176696cb5999d63afe737dbb29f41
   Authorship: UNA-1 v3 deterministic runtime (developed with Google Antigravity engineering/prototyping assistance; no LLMs invoked inside the solver or Lean verification loop).
@@ -9,7 +9,7 @@
   Scope of this Lean 4.32.2 kernel certificate:
     - Kernel-verifies the exact rational prime-chain recurrence telescope across all 16 prime levels (p = 29..97).
     - Kernel-verifies exact Euler-product recurrence rho_{k} = rho_{k-1} * (p_k - 1) / p_k.
-    - Kernel-verifies strict inequalities against Kenta Kitamura (0.8461739827964010), 0.8488, khanukov/erdos302 (0.86085226), and van Doorn (25/28).
+    - Kernel-verifies strict inequalities against Kenta Kitamura (0.8461739827964010), khanukov/erdos302 (0.86085226), and van Doorn (9/10).
   Witness provenance:
     - Per-level smooth-set witnesses (1,089 witnesses across 13,607 intervals) were computed by UNA-1 v3 + OR-Tools CP-SAT
       and exported verbatim in receipts/una1_v3_erdos302_witness_export_14.json.

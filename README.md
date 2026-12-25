@@ -4,7 +4,7 @@
 
 ## What Is UNA / UNA-1?
 
-**UNA** (architected by Tom Budd) is a local-first, **weight-independent deterministic reasoning and formal verification system**. **UNA-1** is UNA's primary reasoning and synthesis engine. During runtime mathematical solving and verification, UNA-1's pipeline runs offline without calling neural language models inside the solver or proof-checking loop: it compiles typed deterministic verification modules (`CANON-BRAIN-56`), orchestrates exact rational and combinatorial solvers (`HiGHS`, `OR-Tools CP-SAT`, Python `fractions.Fraction`), verifies proofs directly in the **Lean 4.32.2** kernel, and seals every stage in an append-only cryptographic audit ledger (`AutonomousTheoremProverFSM` & `VerifiedTheoremMemoryIndex`).
+**UNA** (architected by Tom Budd) is a local-first, **weight-independent deterministic reasoning and formal verification system**. **UNA-1** is UNA's primary reasoning and synthesis engine. During runtime mathematical solving and verification, UNA-1's pipeline runs offline without calling neural language models inside the solver or proof-checking loop: it compiles typed deterministic verification modules, orchestrates exact rational and combinatorial solvers (`HiGHS`, `OR-Tools CP-SAT`, Python `fractions.Fraction`), verifies proofs in the **Lean 4.32.2** kernel, and records each stage in an append-only hash-chained audit log.
 
 > **AI Assistance Disclosure:** External AI assistance (Google Antigravity) was used to help architect, prototype, debug, and package the scripts, documentation, reference prototypes, and Lean certificate emitters in this repository.
 
@@ -12,7 +12,7 @@
 
 | Problem | System / Artifact | Exact Rational Upper Bound | Decimal | Key Milestone | Provenance |
 |---|---|---|---|---|---|
-| **Erdős #302** | **UNA-1 v3** (`UNA1-V3-ERDOS302-WITNESS-EXPORT-14`, `P ≤ 97`, `1,089` CP-SAT witnesses, `13m 09s`) | `1200180973...07413 / 1420686452...28125` (`proofs/una1_v3_erdos302_prime_chain_084479.lean` checks the 16 arithmetic steps only) | **`0.844789`** | **Computational bound (not yet end-to-end formally verified in Lean)** — numerically below `0.846174` (PR #6580), `0.860852`, and `25/28` | UNA-1 v3 deterministic solver runtime (Antigravity-assisted prototyping; CP-SAT witnesses pending Lean kernel formalization) |
+| **Erdős #302** | **UNA-1 v3** (`UNA1-V3-ERDOS302-WITNESS-EXPORT-14`, `P ≤ 97`, `1,089` CP-SAT witnesses, `13m 09s`) | `1200180973...07413 / 1420686452...28125` (`proofs/una1_v3_erdos302_prime_chain_084479.lean` checks the 16 arithmetic steps only) | **`0.844789`** | Computational bound (not yet end-to-end formally verified in Lean). Below Kitamura's Lean-verified `0.8462` and van Doorn's `9/10`; not below Koch's computer-assisted `0.8303` or Lean-checked `0.8446`, or Khanukov's computer-checked `0.8308` (Nov 2026). | UNA-1 v3 deterministic solver runtime (Antigravity-assisted prototyping; CP-SAT witnesses pending Lean kernel formalization) |
 | **Erdős #302** | **UNA-1 v3** (`UNA1-V3-ERDOS302-BELOW-08488-11`, `P ≤ 23`, `224` ckpts, `6,371` drops) | `1,219,323,974,757,155,904,325,531,259 / 1,435,244,214,265,803,406,199,109,375` | `0.849559` | **Computational `P ≤ 23` `< 85%` base** (not yet formally verified in Lean) | UNA-1 v3 deterministic solver runtime (Antigravity-assisted prototyping disclosed) |
 | **Erdős #302** | `erdos302_reference_prototype/erdos302_record_cert.lean` (`2m 29s` Lean 4.32.2) | `367,326,274,049,235,421,559 / 429,700,525,037,531,122,375` | **`0.854843`** | **Full end-to-end standalone Lean 4.32.2 proof over every `Is302Free A`** (improves on `khanukov/erdos302` by `-0.006010`) | Antigravity-assisted reference prototype |
 | **Erdős #301** | **UNA-1 v3** (`UNA1-V3-ERDOS301-ARBK-PUSH-03`, `5m 50s`, `6,793` arb-`k` cuts) | `41,663 / 51,597` (`M = 1,441,440`) | `0.807469` | **Profile arithmetic checked in Lean 4.32.2 `ProfTree`** (cutting planes computed offline) | UNA-1 v3 deterministic solver runtime (Antigravity-assisted prototyping disclosed) |
@@ -21,15 +21,48 @@
 
 See [`CITATION.cff`](CITATION.cff), [`ERDOSPROBLEMS_ANNOUNCEMENT.md`](ERDOSPROBLEMS_ANNOUNCEMENT.md), and [`receipts/una1_v3_native_frontier_receipts_20261221.json`](receipts/una1_v3_native_frontier_receipts_20261221.json) for full citation metadata and SHA-256 receipts.
 
+## Status and scope
+
+This release reports an independent upper bound for Erdős Problem #302:
+`limsup f(N)/N ≤ 0.84478948`, exact rational in
+`receipts/una1_v3_erdos302_witness_export_14.json`.
+
+This is not the best known bound. Bennet Luis Koch's November 2026 preprint
+reports `0.8303` with computer assistance and a separate Lean-checked `0.8446`.
+Dmitry Khanukov's v0.3.0 preprint reports `0.8308`. This result sits below
+Kenta Kitamura's Lean-verified `0.8462` and Wouter van Doorn's `9/10`, and comes
+from a separately built pipeline.
+
+**What is checked**
+- `proofs/una1_v3_erdos302_prime_chain_084479.lean` checks the 16 recurrence
+  steps and the final arithmetic.
+- `erdos302_reference_prototype/erdos302_prime_chain_kernel.lean` proves the
+  recurrence and a branch-and-bound certificate checker sound in general.
+- The 1,089 CP-SAT witnesses are included as data but are not yet checked by
+  the Lean kernel against that checker, so the bound as a whole is
+  computer-assisted, not formally verified.
+
+**How it was made**
+The search and certificates ran locally on UNA, a governed system built by
+Tom Budd, with no language model in the computation itself. Supporting tooling
+was built with outside AI development assistance (Google Antigravity). Solver
+code is kept in a private repository.
+
+Earlier tags `v2026.12.21`, `v2026.12.21.1` and `v2026.12.22` described this work
+as an "all-time best" or "world record". That wording is withdrawn: lower
+bounds had already been reported.
+
+Corrections and independent checks are welcome.
+
 ---
 
 This repository provides a self-contained reproducibility package verifying:
-1. **UNA-1 Native Model-Free Artifacts** (`proofs/`, `receipts/`, `reproduce_all.py`) — UNA-1's weight-independent mathematical, quantum-parity, and real James Webb Space Telescope (JWST) transit-auditing campaigns (`Campaigns 02–17`, plus `una1_v3_native_frontier_receipts_20261221.json`).
-2. **Externally Assisted Reference Prototypes** (`erdos301_divisor_block_prototype/`, `erdos301_v10_profile_cert/`, `erdos301_v11_record/`, `erdos302_reference_prototype/`, `autonomous_lean4_prover_prototype/`) — standalone Lean 4.32.2 (`Init`/`Std` only, zero Mathlib, zero `sorry`, zero `ofReduceBool`, standard core axioms only) and deterministic Python prototypes developed with Google Antigravity assistance strictly outside `<local-workstation-path>` for independent inspection and native UNA-1 reimplementation.
+1. **UNA-1 Native Model-Free Artifacts** (`proofs/`, `receipts/`) — UNA-1's weight-independent mathematical, quantum-parity, and real James Webb Space Telescope (JWST) transit-auditing campaigns (`Campaigns 02–17`, plus `una1_v3_native_frontier_receipts_20261221.json`).
+2. **Externally Assisted Reference Prototypes** (`erdos301_divisor_block_prototype/`, `erdos301_v10_profile_cert/`, `erdos301_v11_record/`, `erdos302_reference_prototype/`, `autonomous_lean4_prover_prototype/`, `breakthroughs/`) — standalone Lean 4.32.2 (`Init`/`Std` only, zero Mathlib, zero `sorry`, zero `ofReduceBool`, standard core axioms only) proofs and receipts developed with Google Antigravity assistance strictly outside `<local-workstation-path>` for independent inspection and native UNA-1 reimplementation.
 
 > [!IMPORTANT]
 > **Authorship & Governance Provenance:**
-> Native UNA-1 artifacts (`proofs/`, `receipts/`, `reproduce_all.py`) and externally assisted reference prototypes (`erdos301_divisor_block_prototype/`, `autonomous_lean4_prover_prototype/`) are strictly separated in both documentation and `receipts/provenance_manifest.json`. Neither category invokes Qwen or any external LLM runtime.
+> Native UNA-1 artifacts (`proofs/`, `receipts/`) and externally assisted reference prototypes (`erdos301_divisor_block_prototype/`, `autonomous_lean4_prover_prototype/`) are strictly separated in both documentation and `receipts/provenance_manifest.json`. Neither category invokes Qwen or any external LLM runtime.
 
 ---
 
@@ -45,10 +78,9 @@ python3 verify_receipts.py
 
 #    (Optional: also invoke the local Lean 4.32.2 kernel on all reference-prototype proofs)
 python3 verify_receipts.py --check-prototype-lean
-
-# 3. Reproduce math, quantum spin-chain, and public MAST JWST results (pure Python 3 stdlib)
-python3 reproduce_all.py
 ```
+
+For browser-based verification without local installation, open any of the interactive Google Colab notebooks in `notebooks/`.
 
 ---
 
@@ -104,7 +136,7 @@ All three corresponding rational certificate JSONs under `erdos301_divisor_block
 - **`erdos301_asymptotic_M720.lean`**: Standalone Lean 4.32.2 end-to-end asymptotic upper density proof for $M = 720$ (`Init`/`Std` only, zero Mathlib, zero `sorry`, zero `ofReduceBool`, standard core axioms only), proving:
   - `Erdos301AsymptoticM720.erdos301_asymptotic_upper_density_M720`: `HasAsymptoticUpperDensityLe A 77 93`
   - `Erdos301AsymptoticM720.erdos301_asymptotic_beats_five_sixths`: `HasAsymptoticUpperDensityLe A 5 6`
-- **`cegis_lean4_prover.py` & `discovery_receipt.json`**: Deterministic counterexample-guided inductive synthesis (CEGIS) Lean 4.32.2 prover across 14 conjectures:
+- **`discovery_receipt.json` and `generated_proofs/`**: receipts and the 10 Lean proofs from a deterministic CEGIS prover (prover code kept private):
   - **10 theorems proved and axiom-audited** via **10 multi-round kernel repairs** (31 total repair rounds) under `generated_proofs/`.
   - **4 false conjectures refuted** by explicit counterexamples.
   - Deterministic receipt digest (`receipt_sha256`): `210f44b6c67a32f2729241f2bb739f27d2ed77a4d1e97e4703e18155bddf1741`.
