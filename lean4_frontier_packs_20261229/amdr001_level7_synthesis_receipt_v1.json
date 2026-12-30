@@ -1,0 +1,44 @@
+{
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "canonical_memory_mutated": false,
+  "lean_file": "/Users/tomstudio/UNA/state/audits/cross_domain_math_bridge_v1/amdr001_level7_synthesis_v1/una_amdr001_level7_cross_domain_synthesis_v1.lean",
+  "lean_sha256": "4acccefae5c7a9ccc1e907c957992f5b5e22e53488ab2cddc5df980cf9bd0511",
+  "qwen_used": false,
+  "recorded_utc": "2026-12-30T00:10:39.690222+00:00",
+  "schema": "UNA_AMDR001_LEVEL7_SYNTHESIS_RECEIPT_V1",
+  "theorems_verified": [
+    "UNAAMDR001Level7Synthesis.iterate_preserves_invariant",
+    "UNAAMDR001Level7Synthesis.cbf_robotics_all_time_safety",
+    "UNAAMDR001Level7Synthesis.number_theory_divisibility_all_steps",
+    "UNAAMDR001Level7Synthesis.economics_budget_floor_all_periods",
+    "UNAAMDR001Level7Synthesis.int_sq_nonneg",
+    "UNAAMDR001Level7Synthesis.lagrange_identity_2d",
+    "UNAAMDR001Level7Synthesis.cauchy_schwarz_2d_int"
+  ],
+  "three_tier_verdict": {
+    "all_three_tiers_passed": false,
+    "artifact_id": "AMDR001_LEVEL7_CROSS_DOMAIN_SYNTHESIS_V1",
+    "holds": {
+      "formal": [],
+      "research": [],
+      "semantic": [
+        "HOLD_SEMANTIC_REVIEW_PENDING"
+      ]
+    },
+    "qwen_used": false,
+    "schema": "UNA_THREE_TIER_VALIDITY_VERDICT_V1",
+    "status": "PASS_FORMAL_ONLY_HOLD_SEMANTIC_VALIDITY",
+    "tiers": {
+      "formal_valid": true,
+      "research_valid": true,
+      "semantic_valid": false
+    },
+    "verdict_sha256": "48d062107e8fec0665c329f7373fe7740e2128894911ccd2b4e90bed8809658e",
+    "zero_llm_runtime": true
+  },
+  "zero_llm_runtime": true
+}

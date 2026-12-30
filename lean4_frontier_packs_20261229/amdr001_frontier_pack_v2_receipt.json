@@ -1,0 +1,44 @@
+{
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "canonical_memory_mutated": false,
+  "lean_file": "/Users/tomstudio/UNA/state/audits/cross_domain_math_bridge_v1/amdr001_frontier_pack_v2/una_amdr001_frontier_pack_v2.lean",
+  "lean_sha256": "dac014fa4985fe6a70cc68ba8c7d30760ccb9f46e9e5c4bdf0b8084c5800f619",
+  "qwen_used": false,
+  "recorded_utc": "2026-12-30T00:20:34.009173+00:00",
+  "schema": "UNA_AMDR001_FRONTIER_PACK_V2_RECEIPT",
+  "theorems_verified": [
+    "UNAAMDR001FrontierPackV2.erdos302_telescoping_triple_family",
+    "UNAAMDR001FrontierPackV2.erdos302_four_term_telescoping_chain",
+    "UNAAMDR001FrontierPackV2.coprime_mul_dvd_of_dvd_of_dvd",
+    "UNAAMDR001FrontierPackV2.erdos699_multi_prime_gcd_lift",
+    "UNAAMDR001FrontierPackV2.int_sq_nonneg",
+    "UNAAMDR001FrontierPackV2.lagrange_identity_3d",
+    "UNAAMDR001FrontierPackV2.cauchy_schwarz_3d_int"
+  ],
+  "three_tier_verdict": {
+    "all_three_tiers_passed": false,
+    "artifact_id": "AMDR001_FRONTIER_PACK_V2",
+    "holds": {
+      "formal": [],
+      "research": [],
+      "semantic": [
+        "HOLD_SEMANTIC_REVIEW_PENDING"
+      ]
+    },
+    "qwen_used": false,
+    "schema": "UNA_THREE_TIER_VALIDITY_VERDICT_V1",
+    "status": "PASS_FORMAL_ONLY_HOLD_SEMANTIC_VALIDITY",
+    "tiers": {
+      "formal_valid": true,
+      "research_valid": true,
+      "semantic_valid": false
+    },
+    "verdict_sha256": "bec5c82d108a7b037019802cb72d07a1219bf5aceba9c0bafff3d9e1ebadb9b7",
+    "zero_llm_runtime": true
+  },
+  "zero_llm_runtime": true
+}

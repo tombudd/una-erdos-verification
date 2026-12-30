@@ -1,0 +1,39 @@
+{
+  "axioms_used": [
+    "propext"
+  ],
+  "canonical_memory_mutated": false,
+  "lean_file": "/Users/tomstudio/UNA/state/audits/cross_domain_math_bridge_v1/amdr001_erdos302_123_v1/una_amdr001_erdos302_123_general_v1.lean",
+  "lean_sha256": "b4033dfa262a1fd4e5a62c9fc36798b300ed855877601375e2fece28f54ebfd3",
+  "qwen_used": false,
+  "recorded_utc": "2026-12-29T23:46:46.226677+00:00",
+  "schema": "UNA_AMDR001_ERDOS302_123_PACK_RECEIPT_V1",
+  "theorems_verified": [
+    "UNAAMDR001Erdos302And123.erdos302_egyptian_triple_identity",
+    "UNAAMDR001Erdos302And123.erdos302_k_scaled_egyptian_family",
+    "UNAAMDR001Erdos302And123.erdos123_prime_power_divisibility_closure",
+    "UNAAMDR001Erdos302And123.erdos123_brown_complete_sequence_step"
+  ],
+  "three_tier_verdict": {
+    "all_three_tiers_passed": false,
+    "artifact_id": "AMDR001_ERDOS302_AND_123_GENERAL_PACK_V1",
+    "holds": {
+      "formal": [],
+      "research": [],
+      "semantic": [
+        "HOLD_SEMANTIC_REVIEW_PENDING"
+      ]
+    },
+    "qwen_used": false,
+    "schema": "UNA_THREE_TIER_VALIDITY_VERDICT_V1",
+    "status": "PASS_FORMAL_ONLY_HOLD_SEMANTIC_VALIDITY",
+    "tiers": {
+      "formal_valid": true,
+      "research_valid": true,
+      "semantic_valid": false
+    },
+    "verdict_sha256": "03aacaadc11233efa1865d7cf243d4f17e621f45968bf458f40410603ef07783",
+    "zero_llm_runtime": true
+  },
+  "zero_llm_runtime": true
+}
